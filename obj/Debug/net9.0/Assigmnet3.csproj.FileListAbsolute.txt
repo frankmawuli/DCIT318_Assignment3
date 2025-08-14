@@ -1,0 +1,14 @@
+C:\Users\slyma\Downloads\Assignment3\Assigmnet3\bin\Debug\net9.0\Assigmnet3.exe
+C:\Users\slyma\Downloads\Assignment3\Assigmnet3\bin\Debug\net9.0\Assigmnet3.deps.json
+C:\Users\slyma\Downloads\Assignment3\Assigmnet3\bin\Debug\net9.0\Assigmnet3.runtimeconfig.json
+C:\Users\slyma\Downloads\Assignment3\Assigmnet3\bin\Debug\net9.0\Assigmnet3.dll
+C:\Users\slyma\Downloads\Assignment3\Assigmnet3\bin\Debug\net9.0\Assigmnet3.pdb
+C:\Users\slyma\Downloads\Assignment3\Assigmnet3\obj\Debug\net9.0\Assigmnet3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\slyma\Downloads\Assignment3\Assigmnet3\obj\Debug\net9.0\Assigmnet3.AssemblyInfoInputs.cache
+C:\Users\slyma\Downloads\Assignment3\Assigmnet3\obj\Debug\net9.0\Assigmnet3.AssemblyInfo.cs
+C:\Users\slyma\Downloads\Assignment3\Assigmnet3\obj\Debug\net9.0\Assigmnet3.csproj.CoreCompileInputs.cache
+C:\Users\slyma\Downloads\Assignment3\Assigmnet3\obj\Debug\net9.0\Assigmnet3.dll
+C:\Users\slyma\Downloads\Assignment3\Assigmnet3\obj\Debug\net9.0\refint\Assigmnet3.dll
+C:\Users\slyma\Downloads\Assignment3\Assigmnet3\obj\Debug\net9.0\Assigmnet3.pdb
+C:\Users\slyma\Downloads\Assignment3\Assigmnet3\obj\Debug\net9.0\Assigmnet3.genruntimeconfig.cache
+C:\Users\slyma\Downloads\Assignment3\Assigmnet3\obj\Debug\net9.0\ref\Assigmnet3.dll
